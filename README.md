@@ -1,8 +1,8 @@
 <div align="center">
 
-# Abraham U. Anumtyo
+<img src="./assets/profile-banner.svg" alt="Abraham U. Anumtyo — Accounting precision, technical curiosity, practical systems" width="100%" />
 
-### Accounting precision. Technical curiosity. Practical systems.
+<br />
 
 Early-career accounting and technology professional developing verifiable skills across software engineering, cloud, cybersecurity, and AI.
 
