@@ -17,7 +17,7 @@ Early-career accounting and technology professional developing verifiable skills
 
 My background spans administrative operations, documentation, data verification, and practical accounting training with QuickBooks. I am building a broader technical practice through structured learning and hands-on projects.
 
-I am especially interested in systems where **financial accuracy, secure workflows, automation, and useful software** meet.
+I am especially interested in systems where **Ai Engennering, cybersecurity, system security secure workflows, automation, Ai Engineering and financial accuracy** meet.
 
 - Based in Abuja, Nigeria
 - B.Tech. in Urban and Regional Planning
@@ -28,10 +28,10 @@ I am especially interested in systems where **financial accuracy, secure workflo
 
 | Discipline | What I am developing |
 | --- | --- |
-| Accounting technology | QuickBooks workflows, bookkeeping, reconciliation, and financial reporting |
+| Accounting technology | QuickBooks workflows, bookkeeping, reconciliation, and financial reporting | smart Ai-carwash, Lifters, secure voucher redeem systems.
 | Software engineering | Python, JavaScript, APIs, databases, testing, and Git |
 | Cloud and DevOps | Linux, Docker, automated delivery, and AWS fundamentals |
-| Cybersecurity | Secure development, network analysis, vulnerability assessment, and risk awareness |
+| Cybersecurity | Secure development, network analysis, vulnerability assessment, and risk awareness | soc 1 Analyst
 | AI engineering | LLM APIs, retrieval, responsible automation, and document workflows |
 
 > I describe planned work as planned and published work as completed. The goal is credible evidence—not an unsupported list of tools.
