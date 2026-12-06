@@ -62,14 +62,6 @@ An AI-assisted workspace for extracting, organising, and reviewing information f
 
 Python · LLM APIs · Retrieval
 
-## Ai Automation
-
-- Developed a three-class image classifier for cats, dogs, and neither, achieving 98.68% test accuracy and integrating it into an interactive Gradio demo.
-
-- **Customer Complaint Routing Bot | n8n**
-
-- Built a configurable customer support bot in n8n that automatically routes complaints to the relevant department by issue type, reducing manual triage.
-
 ## Professional foundation
 
 - **Officer Assistant (NYSC), TETFund** — records, reporting, document review, workflow coordination, confidentiality, and data integrity
